@@ -7,10 +7,9 @@
 
 ## 🧠 About Me
 
-* 🎓 MCA student at I.K. Gujral Punjab Technical University
-* 💻 Focused on **Java Backend Development**
+* 🎓 MCA graduate specializing in Java Backend Development
 * 🌱 Currently learning and building applications with **Spring Boot & Spring Security**
-* 🧩 Strong foundation in **Java, OOP, Collections, SQL, and REST APIs**
+* 🧩 Strong foundation in **Java, OOP, Collections, Multithreading, SQL, and REST APIs**
 * 🚀 Interested in building secure and scalable backend applications
 
 ---
