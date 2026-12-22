@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Sagar Bohara
+# 👋 Hi, I'm Sagar Bohara 
 
-💻 **Java Backend Developer | Spring Boot | SQL**| 🚀 Building Backend Applications
+💻 **Java Backend Developer | Spring Boot | SQL** 🚀 Building Backend Applications
 
 ---
 
@@ -10,6 +10,7 @@
 * 🌱 Currently learning and building applications with **Spring Boot & Spring Security**
 * 🧩 Strong foundation in **Java, OOP, Collections, Multithreading, SQL, and REST APIs**
 * 🚀 Interested in building secure and scalable backend applications
+* 🌐 [Portfolio](https://portfolio-frontend-3o4g.onrender.com/)
 
 ---
 
