@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Sagar Bohara
 
-💻 **Java Backend Developer | Spring Boot | SQL**
-🎓 MCA Student | 🚀 Building Backend Applications
+💻 **Java Backend Developer | Spring Boot | SQL**| 🚀 Building Backend Applications
 
 ---
 
